@@ -1,0 +1,22 @@
+{
+  "id": "agent2api-wasm-codely",
+  "name": "Codely（Unity 团结引擎）",
+  "description": "提供 Codely 模型对话与工具调用，支持设备码登录、令牌粘贴与自动续期，可查询积分并每日签到。",
+  "version": "0.1.0",
+  "protocol": 1,
+  "license": "AGPL-3.0-only",
+  "providers": [
+    {
+      "id": "codely",
+      "label": "Codely",
+      "order": 36,
+      "default_enabled": true
+    }
+  ],
+  "entry": {
+    "wasm32-unknown-unknown": "codely.wasm"
+  },
+  "icons": "assets",
+  "homepage": "https://github.com/qoqxkaqoq/agent2api-wasm-codely",
+  "provider_category": "agent"
+}

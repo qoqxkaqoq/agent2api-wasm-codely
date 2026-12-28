@@ -1,0 +1,19 @@
+agent2api-wasm-codely
+Copyright (c) 2026 norepay (https://github.com/qoqxkaqoq)
+Licensed under AGPL-3.0-only (see LICENSE).
+
+Upstream protocol attribution
+-----------------------------
+Protocol behavior and HMAC signing rules are ported to Rust from dsh-providers-hub
+https://github.com/iJetLi/dsh-providers-hub
+Commit: e49799fb4c66cf2ee128899a45c535d5dbc7671b
+License: MIT (full license text in licenses/dsh-providers-hub-MIT.txt and licenses/SOURCES.json).
+
+SDK attribution
+---------------
+Built with agent2api-wasm-sdk from ProvidersPlugin/Agent2Providers
+https://github.com/ProvidersPlugin/Agent2Providers
+Revision: 5f4daaf81afe335fd138f764ecd3381ee8e5e04b (wasm/sdk)
+License: AGPL-3.0-only.
+
+No proprietary official client binaries, CLI subprocesses or ui/ directories are included.

@@ -1,0 +1,26 @@
+[package]
+name = "agent2api-wasm-codely"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Agent2API native WASM provider for Codely (Unity Tuanjie)"
+repository = "https://github.com/qoqxkaqoq/agent2api-wasm-codely"
+homepage = "https://github.com/qoqxkaqoq/agent2api-wasm-codely"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+agent2api-wasm-sdk = { git = "https://github.com/ProvidersPlugin/Agent2Providers.git", rev = "5f4daaf81afe335fd138f764ecd3381ee8e5e04b", package = "agent2api-wasm-sdk" }
+serde_json = "1"
+sha2 = "0.10"
+hmac = "0.12"
+base64 = "0.22"
+hex = "0.4"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

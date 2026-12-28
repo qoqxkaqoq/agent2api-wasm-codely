@@ -1,0 +1,12 @@
+# Rust build output
+/target/
+/dist/
+*.wasm
+*.zip
+*.zip.sha256
+
+# Local secrets / signing keys
+*.key.json
+.env
+.env.*
+!.env.example

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "package": "agent2api-wasm-codely",
+  "license": "AGPL-3.0-only",
+  "attributions": [
+    {
+      "project": "dsh-providers-hub",
+      "repository": "https://github.com/iJetLi/dsh-providers-hub",
+      "commit": "e49799fb4c66cf2ee128899a45c535d5dbc7671b",
+      "license": "MIT",
+      "paths": [
+        "src/codely-product.ts",
+        "src/codely-sign.ts",
+        "src/codely-auth.ts",
+        "src/codely-auth-service.ts",
+        "src/codely-adapter.ts",
+        "src/codely-credits.ts",
+        "src/openai-compat.ts",
+        "src/sse.ts",
+        "src/model-queue.ts",
+        "tests/unit/codely-sign.spec.ts"
+      ],
+      "licenseText": "dsh-providers-hub-MIT.txt",
+      "scope": "以 Rust / WASM 改写 Codely 的设备码登录、access_token 续期、cli_api_key 换发、推理请求 HMAC 签名与 OpenAI 兼容流式对话、模型状态目录、积分查询和每日签到协议；不包含参考项目的 CLI 子进程通道、账号池轮换、DSML 文本清洗与工具调用纪律提示注入。"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/logo.svg",
+      "source": "self-drawn placeholder mark",
+      "owner": "Agent2Providers contributors",
+      "license": "Original artwork created for this package; not an official Codely or Unity product mark."
+    }
+  ],
+  "proprietaryClientIncluded": false,
+  "externalExecutableIncluded": false,
+  "liveAccountVerified": false
+}
